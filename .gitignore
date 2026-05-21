@@ -1,0 +1,15 @@
+# Build outputs
+dist/
+build/
+
+# Runtime data
+reminders_v*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS
+Thumbs.db
+.DS_Store
